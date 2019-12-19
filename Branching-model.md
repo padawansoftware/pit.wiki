@@ -16,7 +16,7 @@ In order not to mess up the master repository with multiple branches, pushing ne
 
 1. Create a fork of the repository in your account
 2. Create a new branch starting from development and include your code there
-3. Open a new Pull Request with your changes that points to development branch
+3. Open a new Pull Request with your changes that points to development branch and tag it as `feature`
 
 <p align="center">
   <img src="./images/branching-model/feature.png">
@@ -26,8 +26,8 @@ In order not to mess up the master repository with multiple branches, pushing ne
 
 1. Create a form of the repository in your account
 2. Create a new branch starting from master and include your code there
-3. Open a new Pull Request with your fixes that points to master branch and tag it as a bug
-4. Open a new Pull Request with your fixes that points to development branch and tag it as a bug
+3. Open a new Pull Request with your fixes that points to master branch and tag it as `bug`
+4. Open a new Pull Request with your fixes that points to development branch and tag it as `bug`
     1. If your code in master is compatible with the state of development branch, no changes are needed
     2. If your code in master is not compatible with the state of development branch, you will either have to create a new branch from master an include your fix there.
 
