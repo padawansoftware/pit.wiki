@@ -8,6 +8,10 @@ Is a stable branch. It contains the last release of the project. This branch mus
 
 Is an unstable branch. It contains the latest changes coded, but not yet included in a new release.
 
+## Commiting
+
+Each new functionality or bugfix must be included in just a single commit. That way we avoid messing up the repo with multiple commits and we ensure that each commit represents an atomic change in the program.
+
 ## Development guide
 
 In order not to mess up the master repository with multiple branches, pushing new branches to the repository is not permitted. If you want to contribute follow these steps
