@@ -1,5 +1,13 @@
 Here is the coding style to be followed. Please, read this document before start pushing 
 
+### Function names will be in snake_case
+```C
+bool dir_exists(const char path[])
+{
+    // code here
+}
+```
+
 ### Function brackets will be in the next line
 
 ```C
